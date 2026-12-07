@@ -8,8 +8,6 @@ Starter Express 4 API (users and health endpoints) used as the base project for 
 
 - `npm run dev` — start on http://localhost:3000 with reload on change
 - `npm test` — run all tests (Node's built-in runner)
-- `node --test tests/users.test.js` — run one test file
-- `node --test --test-name-pattern="returns 400" tests/users.test.js` — run one test by name
 - `npm run lint` — ESLint
 
 CI (Node 22) runs lint and then tests on every push and pull request.
@@ -20,7 +18,6 @@ CI (Node 22) runs lint and then tests on every push and pull request.
 - Write tests with `node:test`, `node:assert`, and `supertest`, not Jest, Mocha, or Chai.
 - In tests, pass the exported `app` to `supertest`; do not call `listen` or open a port.
 - Return errors as `res.status(code).json({ error: "message" })`, not as plain text or another shape.
-- Convert `:id` parameters with `Number(...)` before calling the store; it compares IDs with `===`.
 
 ## Architecture
 
