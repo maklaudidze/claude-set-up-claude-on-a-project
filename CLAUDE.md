@@ -4,14 +4,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Starter Express 4 API (users and health endpoints) used as the base project for the Claude Code course.
 
-## Commands
-
-- `npm run dev` — start on http://localhost:3000 with reload on change
-- `npm test` — run all tests (Node's built-in runner)
-- `npm run lint` — ESLint
-
-CI (Node 22) runs lint and then tests on every push and pull request.
-
 ## Conventions
 
 - Use CommonJS (`require` / `module.exports`), not ES modules; ESLint parses files as scripts.
